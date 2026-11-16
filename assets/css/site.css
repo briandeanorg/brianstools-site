@@ -109,6 +109,18 @@ h3{font-size:1.1rem;font-weight:700}
 .req{color:var(--slate);font-size:14.5px;margin:0 0 14px}
 .dl-card .btn{width:100%;justify-content:center}
 .file{background:none;color:var(--slate);padding:0;margin-top:8px;font-size:12.5px}
+.dl-steps{margin:0 0 22px;padding-left:1.4em;color:#e2e8f0;font-size:17px}
+.dl-grid+.dl-steps{margin-top:26px}
+.dl-steps>li{margin:0 0 14px;padding-left:4px}
+.dl-steps>li::marker{color:var(--cyan);font-weight:800}
+.dl-get{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:12px}
+.dl-pair{display:inline-flex;align-items:center;gap:10px}
+.dl-or{color:var(--slate);font-size:14px;margin-right:10px}
+.download .cmd{display:inline-block;background:#0b1326;border:1px solid #23314d;color:#e2e8f0;padding:7px 11px;border-radius:8px;font-size:13.5px;max-width:100%;overflow-wrap:anywhere}
+.dl-list{margin:10px 0 0;padding-left:1.2em;color:#cbd5e1;font-size:15px}
+.dl-list li{margin:0 0 12px}
+.dl-list .cmd{display:block;margin-top:7px}
+.dl-list a{color:var(--cyan)}
 .dl-notes{margin-top:28px;color:#cbd5e1;font-size:15px}
 .dl-notes a{color:var(--cyan)}
 

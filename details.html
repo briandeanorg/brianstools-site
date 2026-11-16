@@ -36,12 +36,12 @@
   <p class="eyebrow">Details · README</p>
   <h1>Brian’s Tools</h1>
   <div class="lede"><p>A desktop toolkit for network admins: subnet calculator and summarizer, bit/byte converter, time zone and date calculators, MAC address formatting and vendor lookup, a dig-style DNS client (Digr), ping, ping sweep, traceroute, whois (IP/ASN via <a href="https://www.team-cymru.com" rel="noopener">Team Cymru</a> or ARIN and the other registries, plus domain names), a route-table analyzer, a PeeringDB browser, a text/file compare, and a log timestamp time-zone converter. It runs on Windows, macOS, and Linux and uses only the Python standard library (<code>ipaddress</code>, <code>zoneinfo</code>, Tkinter). The one exception is Windows, which needs <code>pip install tzdata</code> for the time zone database.</p></div>
-  <p class="ver-chip">Version 0.2026.1012.2 · released October 12, 2026</p>
+  <p class="ver-chip">Version 0.2026.1115 · released November 15, 2026</p>
   <p class="tagline"><em>Vibed with Anthropic for Python</em></p>
   <p class="cta"><a class="btn btn-primary" href="/#download">Download</a> <a class="btn btn-ghost" href="/help/">Help</a> <a class="btn btn-ghost" href="https://github.com/briandean/brianstools" rel="noopener"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a></p>
 </div></section>
 <div class="wrap doc-layout">
-  <aside class="doc-toc" aria-label="On this page"><p class="toc-title">On this page</p><ul class="toc"><li><a href="#run-it">Run it</a></li><li><a href="#features">Features</a><ul><li><a href="#f-home">Home</a></li><li><a href="#f-navigation">Navigation</a></li><li><a href="#f-copying-tables">Copying tables</a></li><li><a href="#f-right-click-menu-and-send-to">Right-click menu and Send to</a></li><li><a href="#f-ip-calc">IP Calc</a></li><li><a href="#f-multicast-addresses">Multicast addresses</a></li><li><a href="#f-split">Split</a></li><li><a href="#f-ip-summarize">IP Summarize</a></li><li><a href="#f-bits-bytes">Bits & Bytes</a></li><li><a href="#f-bandwidth-cost">Bandwidth Cost</a></li><li><a href="#f-time-zones">Time Zones</a></li><li><a href="#f-time-calc">Time Calc</a></li><li><a href="#f-mac-format">MAC Format</a></li><li><a href="#f-mac-lookup">MAC Lookup</a></li><li><a href="#f-dns-digr">DNS Digr</a></li><li><a href="#f-ping">Ping</a></li><li><a href="#f-ping-sweep">Ping Sweep</a></li><li><a href="#f-traceroute">Traceroute</a></li><li><a href="#f-whois">Whois</a></li><li><a href="#f-route-table">Route Table</a></li><li><a href="#f-irr-rpki">IRR / RPKI</a></li><li><a href="#f-peeringdb">PeeringDB</a></li><li><a href="#f-compare">Compare</a></li><li><a href="#f-log-times">Log Times</a></li><li><a href="#f-scrolling">Scrolling</a></li><li><a href="#f-resizable-boxes">Resizable boxes</a></li><li><a href="#f-appearance">Appearance</a></li><li><a href="#f-fonts-and-text-size">Fonts and text size</a></li></ul></li><li><a href="#version-and-help">Version and help</a></li><li><a href="#where-settings-are-kept">Where settings are kept</a></li><li><a href="#build-a-standalone-app-optional">Build a standalone app (optional)</a></li><li><a href="#tests">Tests</a></li><li><a href="#files">Files</a></li></ul></aside>
+  <aside class="doc-toc" aria-label="On this page"><p class="toc-title">On this page</p><ul class="toc"><li><a href="#run-it">Run it</a></li><li><a href="#features">Features</a><ul><li><a href="#f-home">Home</a></li><li><a href="#f-navigation">Navigation</a></li><li><a href="#f-copying-tables">Copying tables</a></li><li><a href="#f-right-click-menu-and-send-to">Right-click menu and Send to</a></li><li><a href="#f-ip-calc">IP Calc</a></li><li><a href="#f-multicast-addresses">Multicast addresses</a></li><li><a href="#f-split">Split</a></li><li><a href="#f-ip-summarize">IP Summarize</a></li><li><a href="#f-bits-bytes">Bits & Bytes</a></li><li><a href="#f-bandwidth-cost">Bandwidth Cost</a></li><li><a href="#f-time-zones">Time Zones</a></li><li><a href="#f-time-calc">Time Calc</a></li><li><a href="#f-mac-format">MAC Format</a></li><li><a href="#f-mac-lookup">MAC Lookup</a></li><li><a href="#f-dns-digr">DNS Digr</a></li><li><a href="#f-ping">Ping</a></li><li><a href="#f-ping-sweep">Ping Sweep</a></li><li><a href="#f-traceroute">Traceroute</a></li><li><a href="#f-whois">Whois</a></li><li><a href="#f-route-table">Route Table</a></li><li><a href="#f-irr-rpki">IRR / RPKI</a></li><li><a href="#f-peeringdb">PeeringDB</a></li><li><a href="#f-compare">Compare</a></li><li><a href="#f-log-times">Log Times</a></li><li><a href="#f-scrolling">Scrolling</a></li><li><a href="#f-resizable-boxes">Resizable boxes</a></li><li><a href="#f-appearance">Appearance</a></li><li><a href="#f-fonts-and-text-size">Fonts and text size</a></li></ul></li><li><a href="#version-and-help">Version and help</a></li><li><a href="#changes">Changes</a></li><li><a href="#where-settings-are-kept">Where settings are kept</a></li><li><a href="#build-a-standalone-app-optional">Build a standalone app (optional)</a></li><li><a href="#tests">Tests</a></li><li><a href="#files">Files</a></li></ul></aside>
   <article class="doc">
 
 
@@ -99,7 +99,7 @@ py brianstools.py            # Windows
 <li><strong>Compare</strong> asks for the left or right side.</li>
 </ul>
 </li>
-<li><strong>Tables:</strong> right-clicking a cell sends that cell. With several rows selected, it sends that column for all of them (for example, every IP in a sweep result). Tables with their own menu keep it and gain <strong>Send to</strong> at the bottom. Tables without one get Copy cell, Copy row, and Send to.</li>
+<li><strong>Tables:</strong> right-clicking a cell sends that cell. With several rows selected, it sends that column for all of them (for example, every IP in a sweep result). Tables with their own menu keep it and gain <strong>Send to</strong> at the bottom. Tables without one get Copy cell, Copy row, and Send to. <strong>Ctrl+C</strong> (⌘C on macOS) in any table copies the selected rows as an aligned text table.</li>
 </ul>
 </li>
 <li id="f-ip-calc" class="feature">
@@ -513,7 +513,7 @@ Found addresses are highlighted and counted. The limit is 4,096 addresses per sw
 <p><strong>Ctrl+L / ⌘L</strong> jumps to the input box.</p>
 </li>
 <li>
-<p>Your last input, split sizes, summarize text, converter settings, time zone list, and window size are saved between runs. Settings are kept in <code>%APPDATA%\BriansTools</code> (Windows), <code>~/Library/Application Support/BriansTools</code> (macOS), or <code>~/.config/brianstools</code> (Linux). Settings from the old Subnet Calculator name are carried over automatically the first time.</p>
+<p>Your last input, split sizes, summarize text, converter settings, time zone list, and window size are saved between runs. The window's position isn't saved: it always opens on the primary screen. Settings are kept in <code>%APPDATA%\BriansTools</code> (Windows), <code>~/Library/Application Support/BriansTools</code> (macOS), or <code>~/.config/brianstools</code> (Linux). Settings from the old Subnet Calculator name are carried over automatically the first time.</p>
 </li>
 </ul>
 <h2 id="version-and-help">Version and help</h2>
@@ -521,6 +521,15 @@ Found addresses are highlighted and counted. The limit is 4,096 addresses per sw
 <p><strong>The help file</strong> is written in <code>help.md</code>, the editable source, and compiled to a single self-contained page, <code>help/index.html</code> (logo embedded, contents sidebar, light and dark themes, prints cleanly). <code>build.py</code> compiles it on every build and packs it into the app; to rebuild it by hand, run <code>python3 helpgen.py</code>. In <code>help.md</code>, <code>{{version_line}}</code> and <code>{{version}}</code> are filled in from <code>version.py</code>.</p>
 <p><strong>Opening help:</strong> <strong>☰ Tools → Brian's Tools Help</strong> or <strong>F1</strong>; the <strong>Help</strong> link under the title on Home; the <strong>Help</strong> button in About; and on macOS, <strong>Help → Brian's Tools Help</strong> in the menu bar. The page opens in your web browser from a copy in the settings folder (<code>help/index.html</code>), so it keeps working after a one-file build's temporary folder is cleaned up.</p>
 <p><strong>About:</strong> <strong>☰ Tools → About Brian's Tools</strong> (on macOS also <strong>Brian's Tools → About Brian's Tools</strong>) shows the version, release date, website link, and the Python/Tk/OS versions. <strong>Copy version info</strong> puts all of that on the clipboard for bug reports. <strong>☰ Tools → Website</strong> opens brianstools.net.</p>
+<h2 id="changes">Changes</h2>
+<h3>0.2026.1115 (November 15, 2026)</h3>
+<ul>
+<li><strong>Window always opens on the primary screen.</strong> The app used to reopen at its last position, which could be on a monitor that was no longer connected, leaving the window off-screen and unreachable. Only the window size is remembered now. Positions saved by older versions are ignored, so no settings need to be reset.</li>
+<li><strong>Windows: copied text survives closing the app.</strong> Text copied from the app (Copy buttons, the right-click menu, Ctrl+C, Ctrl+X) used to disappear from the clipboard if the app was closed before pasting. It now stays.</li>
+<li><strong>Ctrl+C in tables.</strong> Ctrl+C (⌘C on macOS) copies the selected rows of any table as an aligned text table. Before, tables could only be copied from the right-click menu or a Copy button.</li>
+<li><strong>Linux: paste replaces the selection.</strong> Pasting over selected text used to insert next to it. Ctrl+A now selects all, matching the right-click menu.</li>
+<li><strong>Linux and macOS: Ctrl+C in read-only boxes.</strong> Clicking an output box now gives it the keyboard focus, so Ctrl+C / ⌘C copies its selection on older Tk versions (8.6).</li>
+</ul>
 <h2 id="where-settings-are-kept">Where settings are kept</h2>
 <p>Everything the app remembers between launches is in <code>settings.json</code>. The downloaded <code>oui.txt</code>, the RPKI VRP cache <code>rpki-vrps.json</code>, the domain RDAP list <code>rdap-dns.json</code>, the Bandwidth Cost comparison <code>costs.json</code>, and the copy of the help page (<code>help/index.html</code>) sit in the same folder:</p>
 <ul>
@@ -535,9 +544,9 @@ Found addresses are highlighted and counted. The limit is 4,096 addresses per sw
 <li><strong>Show settings folder</strong> opens the folder in Finder or Explorer.</li>
 <li><strong>Reset all settings…</strong> clears everything back to defaults after asking. Your oui.txt is kept.</li>
 </ul>
-<p><code>settings.json</code> holds your favorites and their order, the heights you've dragged boxes to, the last favorite you used, appearance, text size, window size, each tool's inputs and options, ping targets with their notes, and the oui.txt location. It's written when the app closes, so edit it by hand only while the app is closed. Deleting it resets everything to defaults.</p>
+<p><code>settings.json</code> holds your favorites and their order, the heights you've dragged boxes to, the last favorite you used, appearance, text size, window size (not its position), each tool's inputs and options, ping targets with their notes, and the oui.txt location. It's written when the app closes, so edit it by hand only while the app is closed. Deleting it resets everything to defaults.</p>
 <h2 id="build-a-standalone-app-optional">Build a standalone app (optional)</h2>
-<p>This lets people run it without installing Python. PyInstaller builds only for the OS it runs on, so run this once on each platform you need:</p>
+<p>Pre-built apps are no longer published, but you can build your own. This lets people run it without installing Python. PyInstaller builds only for the OS it runs on, so run this once on each platform you need:</p>
 <pre><code class="language-bash">python3 -m pip install pyinstaller tzdata
 python3 build.py
 </code></pre>
@@ -615,7 +624,7 @@ icons/               the same icon at 16–1024 px, plus the 1024 px macOS-style
 </main>
 <footer class="site-footer">
   <div class="wrap foot">
-    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1012.2</span></div></div>
+    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1115</span></div></div>
     <nav class="foot-nav"><a href="/">Home</a><a href="/help/">Help</a><a href="/changelog.html">Changelog</a><a href="/details.html">Details</a><a href="/#download">Download</a><a href="/contact.html">Contact</a><a href="https://github.com/briandean/brianstools" rel="noopener">GitHub</a></nav>
     <p class="fine">© 2026 Brian Dean · brianstools.net</p>
   </div>

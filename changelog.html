@@ -36,12 +36,28 @@
   <p class="eyebrow">Changelog</p>
   <h1>What’s new</h1>
   <p class="lede-plain">Every release of Brian’s Tools. Versions before 1.0 are numbered by release date: <strong>0.YYYY.MMDD</strong>, plus <strong>.N</strong> for a second release on the same day.</p>
-  <p class="ver-chip">Latest: Version 0.2026.1012.2 · released October 12, 2026</p>
+  <p class="ver-chip">Latest: Version 0.2026.1115 · released November 15, 2026</p>
   <p class="cta"><a class="btn btn-primary" href="/#download">Download</a> <a class="btn btn-ghost" href="/help/">Help</a></p>
 </div></section>
 <div class="wrap doc-layout">
-  <aside class="doc-toc" aria-label="Releases"><p class="toc-title">Releases</p><ul class="toc"><li><a href="#v0-2026-1012-2">0.2026.1012.2 — October 12, 2026</a></li><li><a href="#v0-2026-1011">0.2026.1011 — October 11, 2026</a></li></ul></aside>
-  <article class="doc changelog"><h2 id="v0-2026-1012-2">0.2026.1012.2 — October 12, 2026</h2>
+  <aside class="doc-toc" aria-label="Releases"><p class="toc-title">Releases</p><ul class="toc"><li><a href="#v0-2026-1115">0.2026.1115 — November 15, 2026</a></li><li><a href="#v0-2026-1012-2">0.2026.1012.2 — October 12, 2026</a></li><li><a href="#v0-2026-1011">0.2026.1011 — October 11, 2026</a></li></ul></aside>
+  <article class="doc changelog"><h2 id="v0-2026-1115">0.2026.1115 — November 15, 2026</h2>
+<h3>New</h3>
+<ul>
+<li><strong>Ctrl+C in tables.</strong> Ctrl+C (⌘C on macOS) copies the selected rows of any table as an aligned text table. Before, tables could only be copied from the right-click menu or a Copy button.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li><strong>Source only: no more pre-built apps.</strong> Releases no longer include the standalone Windows, macOS and Linux builds. To run Brian's Tools, install Python 3.9 or newer, download the code and run <code>brianstools.py</code>. The steps for each system are in the <a href="/#download">Download</a> section. You can still make a standalone app yourself with <code>build.py</code> (<a href="/details.html#build-a-standalone-app-optional">how</a>).</li>
+</ul>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Window always opens on the primary screen.</strong> The app used to reopen at its last position, which could be on a monitor that was no longer connected, leaving the window off-screen and unreachable. Only the window size is remembered now. Positions saved by older versions are ignored, so no settings need to be reset.</li>
+<li><strong>Windows: copied text survives closing the app.</strong> Text copied from the app (Copy buttons, the right-click menu, Ctrl+C, Ctrl+X) used to disappear from the clipboard if the app was closed before pasting. It now stays.</li>
+<li><strong>Linux: paste replaces the selection.</strong> Pasting over selected text used to insert next to it. Ctrl+A now selects all, matching the right-click menu.</li>
+<li><strong>Linux and macOS: Ctrl+C in read-only boxes.</strong> Clicking an output box now gives it the keyboard focus, so Ctrl+C / ⌘C copies its selection on older Tk versions (8.6).</li>
+</ul>
+<h2 id="v0-2026-1012-2">0.2026.1012.2 — October 12, 2026</h2>
 <h3>New</h3>
 <ul>
 <li><strong>PeeringDB tool</strong> (Network group). Look up a network by ASN, a PeeringDB link (<code>/net/</code>, <code>/ix/</code>, <code>/fac/</code>, <code>/org/</code>), an exchange peering IP, or part of a name.
@@ -103,7 +119,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap foot">
-    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1012.2</span></div></div>
+    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1115</span></div></div>
     <nav class="foot-nav"><a href="/">Home</a><a href="/help/">Help</a><a href="/changelog.html">Changelog</a><a href="/details.html">Details</a><a href="/#download">Download</a><a href="/contact.html">Contact</a><a href="https://github.com/briandean/brianstools" rel="noopener">GitHub</a></nav>
     <p class="fine">© 2026 Brian Dean · brianstools.net</p>
   </div>

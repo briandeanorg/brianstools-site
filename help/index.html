@@ -36,7 +36,7 @@
   <p class="eyebrow">Help</p>
   <h1>Brian’s Tools Help</h1>
   <div class="lede"><p>Brian's Tools is a desktop <strong>Network Toolbox</strong> for network engineers and admins. It puts the calculators, lookups and test tools you reach for every day in one window, on Windows, macOS and Linux.</p></div>
-  <p class="ver-chip">Version 0.2026.1012.2 · released October 12, 2026</p>
+  <p class="ver-chip">Version 0.2026.1115 · released November 15, 2026</p>
   <p class="cta"><a class="btn btn-primary" href="/#download">Download</a> <a class="btn btn-ghost" href="/details.html">Technical details</a></p>
 </div></section>
 <div class="wrap doc-layout">
@@ -87,7 +87,7 @@
 <li><strong>Compare</strong> asks for the left or right side.</li>
 </ul>
 </li>
-<li><strong>Tables:</strong> right-clicking a cell sends that cell. With several rows selected, it sends that column for all of them (for example, every IP in a sweep result). Tables with their own menu keep it and gain <strong>Send to</strong> at the bottom. Tables without one get Copy cell, Copy row, and Send to.</li>
+<li><strong>Tables:</strong> right-clicking a cell sends that cell. With several rows selected, it sends that column for all of them (for example, every IP in a sweep result). Tables with their own menu keep it and gain <strong>Send to</strong> at the bottom. Tables without one get Copy cell, Copy row, and Send to. <strong>Ctrl+C</strong> (⌘C on macOS) in any table copies the selected rows as an aligned text table.</li>
 </ul>
 <h3 id="copying-tables">Copying tables</h3>
 <p>Every <strong>Copy table</strong>, <strong>Copy selected</strong>, <strong>Copy history</strong>, <strong>Copy row</strong>, and <strong>Copy routes</strong> gives plain text with a header row, a dashed line under it, and columns padded with spaces so everything lines up under its heading in any monospaced font (terminal, ticket, email in a fixed-width font). Number columns are right-aligned. DNS Digr's <strong>Copy answers</strong> and <strong>Copy output</strong> line up the record fields the same way, and the Route Table summary uses aligned tables too. <strong>Save history…</strong> as <code>.tsv</code> still writes tabs for spreadsheets; any other extension gets the aligned layout. Lists (Copy alive, Copy list, and so on) stay one value per line.</p>
@@ -137,7 +137,7 @@
 <li><strong>Show settings folder</strong> opens the folder in Finder or Explorer.</li>
 <li><strong>Reset all settings…</strong> clears everything back to defaults after asking. Your oui.txt is kept.</li>
 </ul>
-<p><code>settings.json</code> holds your favorites and their order, the last favorite you used, appearance, text size, window size, each tool's inputs and options, ping targets with their notes, and the oui.txt location. It's written when the app closes, so edit it by hand only while the app is closed. Deleting it resets everything to defaults.</p>
+<p><code>settings.json</code> holds your favorites and their order, the last favorite you used, appearance, text size, window size (not its position), each tool's inputs and options, ping targets with their notes, and the oui.txt location. It's written when the app closes, so edit it by hand only while the app is closed. Deleting it resets everything to defaults.</p>
 <h2 id="ip-tools">IP tools</h2>
 <h3 id="ip-calc">IP Calc</h3>
 <p>One input box that detects IPv4 vs IPv6.</p>
@@ -552,6 +552,11 @@ Found addresses are highlighted and counted. The limit is 4,096 addresses per sw
 <td>Ctrl+S</td>
 </tr>
 <tr>
+<td>Copy the selected table rows</td>
+<td>⌘C</td>
+<td>Ctrl+C</td>
+</tr>
+<tr>
 <td>Context menu</td>
 <td>right-click or Ctrl-click</td>
 <td>right-click</td>
@@ -606,7 +611,7 @@ Found addresses are highlighted and counted. The limit is 4,096 addresses per sw
 <li><strong>First launch is blocked:</strong> on macOS, right-click the app and choose <strong>Open</strong>. On Windows, SmartScreen → <strong>More info</strong> → <strong>Run anyway</strong>.</li>
 </ul>
 <h2 id="about">About</h2>
-<p>Version 0.2026.1012.2 · released October 12, 2026 · <a href="https://brianstools.net" rel="noopener">brianstools.net</a></p>
+<p>Version 0.2026.1115 · released November 15, 2026 · <a href="https://brianstools.net" rel="noopener">brianstools.net</a></p>
 <p>Brian's Tools is made by Brian Dean. Downloads, updates and news are at <a href="https://brianstools.net" rel="noopener">brianstools.net</a>.</p>
 <p>Versions before 1.0 are numbered by release date: <strong>0.YYYY.MMDD</strong>. For example, 0.2026.1011 was released on October 11, 2026, so a higher number is always newer.</p>
 <p class="print-note">In the app: <strong>☰ Tools → Brian’s Tools Help</strong> or <strong>F1</strong> opens this guide offline.</p></article>
@@ -615,7 +620,7 @@ Found addresses are highlighted and counted. The limit is 4,096 addresses per sw
 </main>
 <footer class="site-footer">
   <div class="wrap foot">
-    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1012.2</span></div></div>
+    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1115</span></div></div>
     <nav class="foot-nav"><a href="/">Home</a><a href="/help/">Help</a><a href="/changelog.html">Changelog</a><a href="/details.html">Details</a><a href="/#download">Download</a><a href="/contact.html">Contact</a><a href="https://github.com/briandean/brianstools" rel="noopener">GitHub</a></nav>
     <p class="fine">© 2026 Brian Dean · brianstools.net</p>
   </div>

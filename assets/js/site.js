@@ -7,20 +7,12 @@
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
 
-  // highlight the visitor's OS in the download section and point the hero button at it
+  // highlight the visitor's OS in the download section
   var ua = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || navigator.userAgent || '';
   var os = /win/i.test(ua) ? 'windows' : /mac|iphone|ipad/i.test(ua) ? 'macos' : /linux|x11|cros/i.test(ua) ? 'linux' : null;
-  var names = { windows: 'Windows', macos: 'macOS', linux: 'Linux' };
   if (os) {
     var card = document.querySelector('.dl-card[data-os="' + os + '"]');
-    var hero = document.getElementById('primary-dl');
-    if (card) {
-      card.classList.add('is-you');
-      if (hero) {
-        hero.textContent = 'Download for ' + names[os];
-        hero.href = card.querySelector('a.btn').href;
-      }
-    }
+    if (card) card.classList.add('is-you');
   }
 
   // details page: highlight the current section in the table of contents

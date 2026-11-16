@@ -42,8 +42,8 @@
         <a class="btn btn-primary" id="primary-dl" href="#download">Download</a>
         <a class="btn btn-ghost" href="/help/">Read the help</a>
       </div>
-      <p class="hero-meta">Version 0.2026.1012.2 · released October 12, 2026 · No account, no telemetry, no ads</p>
-      <a class="whatsnew" href="/changelog.html"><span>New</span> PeeringDB tool, Team Cymru in Whois, resizable boxes and tables →</a>
+      <p class="hero-meta">Version 0.2026.1115 · released November 15, 2026 · No account, no telemetry, no ads</p>
+      <a class="whatsnew" href="/changelog.html"><span>New</span> Window and clipboard fixes, Ctrl+C in tables, now runs from source →</a>
     </div>
     <img class="hero-icon" src="/assets/brand/app-icon.svg" alt="" width="220" height="220">
   </div>
@@ -52,7 +52,7 @@
 
 <section class="pillars wrap">
   <article><h3>Local</h3><p>Runs on your computer with no account, telemetry or ads. Calculators, Compare, Log Times, Route Table and Bandwidth Cost work fully offline; the rest only contact the servers you point them at. <a href="/help/#network-use-and-privacy">What it connects to</a></p></article>
-  <article><h3>Lightweight</h3><p>Built on the Python standard library and shipped as one standalone app per platform. The help is built in (F1), and your favorites, tabs and settings are remembered.</p></article>
+  <article><h3>Lightweight</h3><p>Built on the Python standard library: one small download that runs anywhere Python does, with nothing else to install on macOS and Linux and one small package on Windows. The help is built in (F1), and your favorites, tabs and settings are remembered.</p></article>
   <article><h3>Made for the job</h3><p>Paste <code>show</code> output, firewall logs or AS paths and the tools pick out what they need. Right-click → <strong>Send to</strong> moves anything between tools, every Copy gives neatly aligned text for tickets, and every box and table can be resized.</p></article>
 </section>
 
@@ -81,29 +81,42 @@
 <section class="download" id="download">
   <div class="wrap">
     <h2>Download</h2>
-    <p class="section-lede">Pre-release builds for each platform — no Python needed. Version 0.2026.1012.2 · released October 12, 2026.</p>
+    <p class="section-lede">Brian’s Tools runs from its Python source. Pre-built apps are no longer provided, so setup is three short steps. Version 0.2026.1115 · released November 15, 2026.</p>
+    <ol class="dl-steps">
+      <li><strong>Get the code.</strong> Download the zip and unzip it anywhere, or clone the repository.
+        <div class="dl-get"><a class="btn btn-primary" id="source-dl" href="https://github.com/briandean/brianstools/archive/refs/heads/main.zip">Download the code (.zip)</a><code class="cmd">git clone https://github.com/briandean/brianstools.git</code></div></li>
+      <li><strong>Set up Python for your system.</strong> Python 3.9 or newer with Tk is all it needs.</li>
+    </ol>
     <div class="dl-grid"><article class="dl-card" data-os="windows">
       <div class="dl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5.5 10.5 4.4v7.1H3zm8.5-1.2L21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zm8.5 0H21V21l-9.5-1.3z"/></svg></div>
       <h3>Windows</h3>
-      <p class="req">Standalone .exe, zipped — no install</p>
-      <a class="btn btn-primary" href="https://github.com/briandean/brianstools/releases/download/0.2026.1012.2/BriansTools_Win.zip">Download for Windows</a>
-      <code class="file">BriansTools_Win.zip</code>
+      <ol class="dl-list">
+        <li>Install Python from <a href="https://www.python.org/downloads/" rel="noopener">python.org</a>. Leave “tcl/tk and IDLE” checked.</li>
+        <li>Add the time zone data:<code class="cmd">py -m pip install tzdata</code></li>
+      </ol>
     </article><article class="dl-card" data-os="macos">
       <div class="dl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9-.8 0-2-.9-3.3-.9-1.7 0-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.8-1.1-2.8-4.2zM13.9 5.2c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg></div>
       <h3>macOS</h3>
-      <p class="req">Standalone .app, zipped</p>
-      <a class="btn btn-primary" href="https://github.com/briandean/brianstools/releases/download/0.2026.1012.2/BriansTools_Mac.zip">Download for macOS</a>
-      <code class="file">BriansTools_Mac.zip</code>
+      <ol class="dl-list">
+        <li>Install Python from <a href="https://www.python.org/downloads/" rel="noopener">python.org</a>, or with Homebrew:<code class="cmd">brew install python python-tk</code></li>
+        <li>Nothing else to install.</li>
+      </ol>
     </article><article class="dl-card" data-os="linux">
       <div class="dl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c-2.2 0-3.5 1.8-3.5 4.3 0 1.4.3 2.3-.6 3.6-1.2 1.6-2.8 3.6-2.8 6.1 0 .8.2 1.4.5 2-.9.4-1.8 1-1.6 1.9.3 1.2 2.4 1 3.7 1.6 1.2.5 2.1.6 2.8-.2.6.2 1.4.3 2.2.3s1.6-.1 2.2-.3c.7.8 1.6.7 2.8.2 1.3-.6 3.4-.4 3.7-1.6.2-.9-.7-1.5-1.6-1.9.3-.6.5-1.2.5-2 0-2.5-1.6-4.5-2.8-6.1-.9-1.3-.6-2.2-.6-3.6C15.5 3.8 14.2 2 12 2zm-1.5 4a.9 1.1 0 1 1 0 2.2.9 1.1 0 0 1 0-2.2zm3 0a.9 1.1 0 1 1 0 2.2.9 1.1 0 0 1 0-2.2zM12 8.6c.8 0 1.9.5 1.9.9s-1.1 1.1-1.9 1.1-1.9-.7-1.9-1.1.9-.9 1.9-.9z"/></svg></div>
       <h3>Linux</h3>
-      <p class="req">Standalone binary, zipped</p>
-      <a class="btn btn-primary" href="https://github.com/briandean/brianstools/releases/download/0.2026.1012.2/BriansTools_Linux.zip">Download for Linux</a>
-      <code class="file">BriansTools_Linux.zip</code>
+      <ol class="dl-list">
+        <li>Debian / Ubuntu:<code class="cmd">sudo apt install python3 python3-tk</code></li>
+        <li>Fedora / RHEL:<code class="cmd">sudo dnf install python3 python3-tkinter</code></li>
+      </ol>
     </article></div>
+    <ol class="dl-steps" start="3">
+      <li><strong>Run it.</strong> Open a terminal in the unzipped folder and start the app:
+        <div class="dl-get"><span class="dl-pair"><code class="cmd">py brianstools.py</code><span class="dl-or">Windows</span></span><span class="dl-pair"><code class="cmd">python3 brianstools.py</code><span class="dl-or">macOS / Linux</span></span></div></li>
+    </ol>
     <div class="dl-notes">
-      <p><strong>First run:</strong> builds aren’t code-signed yet. On Windows choose <em>More info → Run anyway</em> in SmartScreen; on macOS right-click the app and choose <em>Open</em>.</p>
-      <p><a href="/changelog.html">What’s new</a> · <a href="https://github.com/briandean/brianstools/releases/tag/0.2026.1012.2" rel="noopener">Release files</a> · <a href="https://github.com/briandean/brianstools" rel="noopener">Source code on GitHub</a> · <a href="/details.html#run-it">Run from source with Python 3.9+</a> · <a href="/help/">Help</a></p>
+      <p><strong>Updating:</strong> download the code again and replace the folder. Your settings are kept separately, so nothing is lost.</p>
+      <p><strong>Want a standalone app?</strong> You can still build one for your own system with <code>build.py</code>. <a href="/details.html#build-a-standalone-app-optional">How to build it</a></p>
+      <p><a href="/changelog.html">What’s new</a> · <a href="https://github.com/briandean/brianstools/releases" rel="noopener">Releases</a> · <a href="https://github.com/briandean/brianstools" rel="noopener">Source code on GitHub</a> · <a href="/details.html#run-it">More on running it</a> · <a href="/help/">Help</a></p>
     </div>
   </div>
 </section>
@@ -111,7 +124,7 @@
 </main>
 <footer class="site-footer">
   <div class="wrap foot">
-    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1012.2</span></div></div>
+    <div class="foot-brand"><img src="/assets/brand/mark-reversed.svg" alt="" width="54" height="36"><div><strong>Brian’s Tools</strong><span>Network Toolbox · 0.2026.1115</span></div></div>
     <nav class="foot-nav"><a href="/">Home</a><a href="/help/">Help</a><a href="/changelog.html">Changelog</a><a href="/details.html">Details</a><a href="/#download">Download</a><a href="/contact.html">Contact</a><a href="https://github.com/briandean/brianstools" rel="noopener">GitHub</a></nav>
     <p class="fine">© 2026 Brian Dean · brianstools.net</p>
   </div>
