@@ -35,7 +35,7 @@ h3{font-size:1.1rem;font-weight:700}
 .bar{display:flex;align-items:center;justify-content:space-between;height:68px}
 .brand img{display:block;height:34px;width:auto}
 .nav{display:flex;align-items:center;gap:6px}
-.nav a{color:#cbd5e1;text-decoration:none;font-weight:500;font-size:15px;padding:8px 12px;border-radius:8px}
+.nav a{color:#cbd5e1;text-decoration:none;font-weight:400;font-size:15px;padding:8px 12px;border-radius:8px}
 .nav a:hover{color:#fff;background:#1e293b}
 .nav a[aria-current=page]{color:#fff;box-shadow:inset 0 -2px 0 var(--cyan);border-radius:0}
 .nav .gh{display:inline-flex;align-items:center;gap:8px;border:1px solid #334155;margin-left:8px}
